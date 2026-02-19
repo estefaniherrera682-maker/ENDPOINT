@@ -2,7 +2,7 @@ const http = require('http');
 http.createServer((req, res) => {
     if (req.url == "/usuario") {
  const usuario = {
-    nombre: "Oscar",
+    nombre: "estefani",
     rol: "Ingeniero",
     activo: true
   };
